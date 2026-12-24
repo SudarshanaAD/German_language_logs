@@ -5,5 +5,5 @@ This repository tracks my weekly progress in learning German from A1 level, incl
 ![Duolingo Streak Badge](https://img.shields.io/badge/Duolingo_Streak-187_days-brightgreen?logo=duolingo)
 
 ## Current Stats
-- **XP:** 40579
+- **XP:** 40659
 - **Streak:** 187 days 🔥
